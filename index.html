@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+<title>YA-MAN | Luxury Beauty Technology | Sticky Blur Nav + Content Section</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- STICKY BLACK NAVBAR with dynamic blur -->
+<div class="navbar" id="navbar">
+  
+  <!-- Desktop Left Menu -->
+  <div class="nav-left">
+    <div class="nav-item dropdown">
+      Features
+      <div class="dropdown-menu">
+        <div class="column">
+          <span>New Arrivals</span>
+          <span>Bestsellers</span>
+          <span>Limited Edition</span>
+        </div>
+        <div class="column">
+          <span>Premium Devices</span>
+          <span>Expert Picks</span>
+          <span>Gift Sets</span>
+        </div>
+      </div>
+    </div>
+    <div class="nav-item">All Products</div>
+    <div class="nav-item">Beauty Devices</div>
+    <div class="nav-item">Skincare</div>
+    <div class="nav-item">By Concern</div>
+    <div class="nav-item">About Us</div>
+    <div class="nav-item">User Manual</div>
+  </div>
+  
+  <!-- Right Side -->
+  <div class="nav-right">
+<div class="nav-right">
+  <div class="nav-item">
+    <!-- user icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1H3zm5-6a3 3 0 1 0-3-3 3 3 0 0 0 3 3z"/>
+    </svg>
+  </div>
+  <div class="nav-item">
+    <!-- magnifying glass icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 1.656a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/>
+    </svg>
+  </div>
+  <div class="nav-item">
+    <!-- shopping bag icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M8 1a2 2 0 0 0-2 2v1H1.5A.5.5 0 0 0 1 4.5v9a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5v-9a.5.5 0 0 0-.5-.5H10V3a2 2 0 0 0-2-2zm0 1a1 1 0 0 1 1 1v1H7V3a1 1 0 0 1 1-1zm-5.5 3h11v8h-11v-8z"/>
+    </svg>
+  </div>
+</div>
+    
+    <div class="flag-selector" id="flagSelector">
+      <div class="current-flag">
+        <span class="flag-icon" id="selectedFlagEmoji">🌍</span>
+        <span class="country-code" id="selectedCountryCode">INT</span>
+        <i class="chevron-icon" id="chevronIcon">▼</i>
+      </div>
+      <div class="flag-dropdown-panel" id="flagDropdownPanel">
+        <div class="flag-option" data-country="US" data-flag="🇺🇸" data-code="US">
+          <span class="flag-emoji">🇺🇸</span>
+          <span class="country-text">United States</span>
+        </div>
+        <div class="flag-option" data-country="JP" data-flag="🇯🇵" data-code="JP">
+          <span class="flag-emoji">🇯🇵</span>
+          <span class="country-text">Japan</span>
+        </div>
+        <div class="flag-option" data-country="KR" data-flag="🇰🇷" data-code="KR">
+          <span class="flag-emoji">🇰🇷</span>
+          <span class="country-text">South Korea</span>
+        </div>
+        <div class="flag-option" data-country="FR" data-flag="🇫🇷" data-code="FR">
+          <span class="flag-emoji">🇫🇷</span>
+          <span class="country-text">France</span>
+        </div>
+        <div class="flag-option" data-country="GB" data-flag="🇬🇧" data-code="UK">
+          <span class="flag-emoji">🇬🇧</span>
+          <span class="country-text">United Kingdom</span>
+        </div>
+        <div class="flag-option" data-country="DE" data-flag="🇩🇪" data-code="DE">
+          <span class="flag-emoji">🇩🇪</span>
+          <span class="country-text">Germany</span>
+        </div>
+        <div class="flag-option" data-country="IT" data-flag="🇮🇹" data-code="IT">
+          <span class="flag-emoji">🇮🇹</span>
+          <span class="country-text">Italy</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Mobile Hamburger Button -->
+  <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</div>
+
+<!-- MOBILE NAVIGATION OVERLAY -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay">
+  <button class="close-mobile" id="closeMobileBtn" aria-label="Close menu">✕</button>
+  <div class="mobile-dropdown-group">
+    <div class="mobile-features-title">✦ FEATURES</div>
+    <div class="mobile-features-grid">
+      <span>New Arrivals</span>
+      <span>Bestsellers</span>
+      <span>Limited Edition</span>
+      <span>Premium Devices</span>
+      <span>Expert Picks</span>
+      <span>Gift Sets</span>
+    </div>
+  </div>
+  <div class="mobile-nav-item">All Products</div>
+  <div class="mobile-nav-item">Beauty Devices</div>
+  <div class="mobile-nav-item">Skincare</div>
+  <div class="mobile-nav-item">By Concern</div>
+  <div class="mobile-nav-item">About Us</div>
+  <div class="mobile-nav-item">User Manual</div>
+  <div class="mobile-nav-item">LOGIN</div>
+  <div class="mobile-nav-item">SEARCH</div>
+  <div class="mobile-nav-item">BAG (0)</div>
+  <div class="mobile-nav-item" id="mobileFlagSelector" style="border-bottom: none; margin-top: 6px; font-size: 12px; opacity: 0.8;">
+    🌐 Change Region (tap flag)
+  </div>
+</div>
+
+<section class="hero" id="heroSection">
+  <img src="hero.png" alt="YAMAN luxury beauty hero">
+  
+  <div class="logo-3d-container" id="logo3dContainer">
+    <img src="logo.png" alt="YAMAN Logo" class="hero-logo-img" id="mainLogo">
+  </div>
+</section>
+<section class="products-3d-section">
+    <div class="particles-wrap">
+  <img src="pop1.png" class="particle p1">
+  <!-- <img src="ppp.png" class="particle p2"> -->
+  <img src="pp.png" class="particle p3">
+  <!-- <img src="pop1.png" class="particle p4"> -->
+  <!-- <img src="pp.png" class="particle p5"> -->
+  <img src="ppp.png" class="particle p6">
+</div>
+  <div class="section-container">
+    <h2 class="section-title-3d">Sculpted by Innovation</h2>
+    <p class="section-subtitle-3d">EXPERIENCE THE 3D DIMENSION OF BEAUTY</p>
+    
+    <div class="product-3d-grid">
+      <!-- Product 1 - 3D Card -->
+      <div class="product-3d-card" data-tilt data-tilt-max="8">
+        <div class="product-3d-image">
+          <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=600&auto=format" alt="Photo PLUS Prestige">
+        </div>
+        <div class="product-3d-info">
+          <div class="product-3d-badge">BESTSELLER</div>
+          <h3 class="product-3d-title">Photo PLUS Prestige</h3>
+          <div class="product-3d-price">$699 <small>USD</small></div>
+          <p class="product-3d-desc">Advanced RF + LED synergy for skin tightening, lifting, and radiant glow. Japanese precision engineering.</p>
+          <button class="product-3d-btn" data-prod="Photo PLUS Prestige">DISCOVER MORE →</button>
+        </div>
+      </div>
+      
+      <!-- Product 2 - 3D Card -->
+      <div class="product-3d-card" data-tilt data-tilt-max="8">
+        <div class="product-3d-image">
+          <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?q=80&w=600&auto=format" alt="Bloom Lift Serum">
+        </div>
+        <div class="product-3d-info">
+          <div class="product-3d-badge">NEW</div>
+          <h3 class="product-3d-title">Bloom Lift Serum</h3>
+          <div class="product-3d-price">$159 <small>USD</small></div>
+          <p class="product-3d-desc">Intensive lifting serum with rare Japanese botanical extracts. Plumps, firms, and restores elasticity.</p>
+          <button class="product-3d-btn" data-prod="Bloom Lift Serum">DISCOVER MORE →</button>
+        </div>
+      </div>
+      
+      <!-- Product 3 - 3D Card -->
+      <div class="product-3d-card" data-tilt data-tilt-max="8">
+        <div class="product-3d-image">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=600&auto=format" alt="LED Light Mask">
+        </div>
+        <div class="product-3d-info">
+          <div class="product-3d-badge">LIMITED</div>
+          <h3 class="product-3d-title">LED Light Mask Pro</h3>
+          <div class="product-3d-price">$499 <small>USD</small></div>
+          <p class="product-3d-desc">Professional-grade 7-color LED therapy. Boosts collagen, reduces inflammation, and enhances radiance.</p>
+          <button class="product-3d-btn" data-prod="LED Light Mask Pro">DISCOVER MORE →</button>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Brand Story with Liquid Bottom -->
+    <div class="brand-story">
+      <div class="story-text">
+        <h3>The Art of Japanese Beauty Technology</h3>
+        <p>Since 1978, YA-MAN has pioneered the fusion of luxury skincare and cutting-edge innovation. Each device is meticulously crafted in Japan, combining decades of research with the finest materials.</p>
+        <p>Our philosophy blends traditional Japanese aesthetics with modern science, delivering transformative results that honor both nature and technology.</p>
+        <a href="#" class="cta-button">EXPLORE OUR STORY →</a>
+      </div>
+      <div class="story-image"></div>
+    </div>
+  </div>
+</section>
+<!-- FLOATING PARTICLES BACKGROUND -->
+
+
+
+<section class="blog-section">
+  <div class="blog-container">
+    
+    <h2 class="blog-title">Insights & Rituals</h2>
+    <p class="blog-subtitle">DISCOVER BEAUTY, TECHNOLOGY & WELLNESS</p>
+
+    <div class="blog-grid">
+
+      <div class="blog-card">
+        <div class="blog-media">
+          <div class="blog-mask">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=2070&auto=format&fit=crop">
+          </div>
+        </div>
+        <div class="blog-content">
+          <span class="blog-tag">SKINCARE</span>
+          <h3>The Future of Anti-Aging Technology</h3>
+          <p>Discover how RF are redefining modern skincare routines.</p>
+          <a href="#">READ MORE →</a>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-media">
+          <div class="blog-mask">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=2070&auto=format&fit=crop">
+          </div>
+        </div>
+        <div class="blog-content">
+          <span class="blog-tag">RITUAL</span>
+          <h3>Japanese Beauty Rituals Explained</h3>
+          <p>A deep dive into timeless techniques used for radiant skin.</p>
+          <a href="#">READ MORE →</a>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <div class="blog-media">
+          <div class="blog-mask">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=2070&auto=format&fit=crop">
+          </div>
+        </div>
+        <div class="blog-content">
+          <span class="blog-tag">WELLNESS</span>
+          <h3>Self-Care Meets Innovation</h3>
+          <p>Blending relaxation with cutting-edge devices.</p>
+          <a href="#">READ MORE →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <section class="products-3d-section products-two">
+    <!-- FLOATING PARTICLES -->
+<img src="pop1.png" class="floating-particle particle-top">
+<img src="pp.png" class="floating-particle particle-bottom">
+  <div class="products-3d-wrapper">
+    <h2 class="carousel-title">Products</h2>
+      <p class="section-subtitle-3d subtitle-two">EXPERIENCE THE 3D DIMENSION OF BEAUTY</p>
+    <div class="carousel-3d-container">
+      <button class="carousel-arrow left-arrow">‹</button>
+      <div class="carousel-3d">
+        <div class="carousel-3d-item">
+          <img src="machine1.png" alt="Product 1">
+        </div>
+        <div class="carousel-3d-item">
+          <img src="machine2.png" alt="Product 2">
+        </div>
+        <div class="carousel-3d-item">
+          <img src="machine3.png" alt="Product 3">
+        </div>
+        <div class="carousel-3d-item">
+          <img src="machine4.png" alt="Product 4">
+        </div>
+        <div class="carousel-3d-item">
+          <img src="machine1.png" alt="Product 5">
+        </div>
+        <div class="carousel-3d-item">
+          <img src="machine3.png" alt="Product 6">
+        </div>
+      </div>
+      <button class="carousel-arrow right-arrow">›</button>
+    </div>
+      <div class="see-more-wrapper">
+    <a href="#" class="see-more-btn">SEE MORE →</a>
+  </div>
+</div>
+
+
+
+  <footer class="premium-footer glass-footer animate-on-scroll">
+
+    <!-- TRUST ICONS STRIP -->
+<section class="trust-strip">
+  <div class="trust-container">
+
+    <div class="trust-item">
+      <div class="trust-icon">✔</div>
+      <h4>Authentic product</h4>
+      <p>Direct from the brand, always genuine.</p>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">🛡</div>
+      <h4>1-year warranty</h4>
+      <p>Peace of mind with every purchase.<br><small>*For device only.</small></p>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">🔒</div>
+      <h4>Secure checkout</h4>
+      <p>Your information is protected at every step.</p>
+    </div>
+
+    <div class="trust-item">
+      <div class="trust-icon">🚚</div>
+      <h4>Fast shipping</h4>
+      <p>Prompt delivery from our trusted partners.</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- PARTICLES -->
+<div class="footer-particles">
+  <!-- generate many particles -->
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+  <span class="p"></span>
+</div>
+
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <img src="yaman-white.png" alt="YA-MAN Logo">
+    </div>
+
+    <!-- CENTER NAV (3 PER COLUMN) -->
+    <div class="footer-center">
+
+      <div class="nav-column">
+        <a href="#">Features</a>
+        <a href="#">All Products</a>
+        <a href="#">Beauty Devices</a>
+      </div>
+
+      <div class="nav-column">
+        <a href="#">Skincare</a>
+        <a href="#">By Concern</a>
+        <a href="#">About Us</a>
+      </div>
+
+      <div class="nav-column">
+        <a href="#">User Manual</a>
+        <a href="#">Support</a>
+        <a href="#">Contact</a>
+      </div>
+
+    </div>
+
+    <!-- RIGHT NEWSLETTER -->
+    <div class="footer-right">
+      <h3>Join the Experience</h3>
+      <p>Receive exclusive drops & beauty insights</p>
+
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 YA-MAN — Luxury Beauty Technology
+  </div>
+
+</footer>
+  
+  <script src="script.js"></script>
+
+</body>
+</html>
